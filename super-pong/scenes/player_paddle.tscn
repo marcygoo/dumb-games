@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d4hgh2ykx0maq"]
+
+[ext_resource type="Script" uid="uid://cps10ceosu4ds" path="res://scripts/player_paddle.gd" id="1_yyijc"]
+[ext_resource type="Texture2D" uid="uid://qb8y0xshh72y" path="res://textures/pong.png" id="2_uktar"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(16, 16)
+
+[node name="player_paddle" type="CharacterBody2D" unique_id=1906975850]
+scale = Vector2(1, 10)
+script = ExtResource("1_yyijc")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1739603056]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1967295785]
+texture = ExtResource("2_uktar")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1838514950]
+shape = SubResource("RectangleShape2D_h2yge")

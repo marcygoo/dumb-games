@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cndi0ryw7saq0"]
+
+[ext_resource type="Script" uid="uid://b1ge72lc2d8c3" path="res://scripts/wall.gd" id="1_wykyb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+
+[node name="wall" type="Area2D" unique_id=363569693]
+script = ExtResource("1_wykyb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1750630391]
+scale = Vector2(1, 32.4)
+shape = SubResource("RectangleShape2D_lquwl")

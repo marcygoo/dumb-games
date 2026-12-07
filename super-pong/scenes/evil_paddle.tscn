@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b21x8ja015i2"]
+
+[ext_resource type="Script" uid="uid://cvaanuuuqul5x" path="res://scripts/evil_paddle.gd" id="1_ifqqe"]
+[ext_resource type="Texture2D" uid="uid://qb8y0xshh72y" path="res://textures/pong.png" id="1_iug1l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ifqqe"]
+size = Vector2(16, 16)
+
+[node name="evil_paddle" type="CharacterBody2D" unique_id=1928035259]
+scale = Vector2(1, 10)
+script = ExtResource("1_ifqqe")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=51844288]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=972522736]
+texture = ExtResource("1_iug1l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2002062043]
+shape = SubResource("RectangleShape2D_ifqqe")

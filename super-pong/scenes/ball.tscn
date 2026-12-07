@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://lv0v3yp56q56"]
+
+[ext_resource type="Texture2D" uid="uid://qb8y0xshh72y" path="res://textures/pong.png" id="1_7s4qf"]
+[ext_resource type="Script" uid="uid://4tuuc031ighc" path="res://scripts/ball.gd" id="1_cxlvu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1bvp3"]
+radius = 9.055386
+
+[node name="ball" type="CharacterBody2D" unique_id=267433318]
+script = ExtResource("1_cxlvu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1788030205]
+shape = SubResource("CircleShape2D_1bvp3")
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="." unique_id=875007687]
+remote_path = NodePath("../Node/Sprite2D")
+update_rotation = false
+
+[node name="Node" type="Node" parent="." unique_id=1379957546]
+
+[node name="Sprite2D" type="Sprite2D" parent="Node" unique_id=628305493]
+texture = ExtResource("1_7s4qf")

@@ -1,0 +1,13 @@
+res://scripts/ball.gd
+res://scenes/ball.tscn
+res://scenes/sprite_2d.gd
+res://main.tscn
+res://scenes/floor.tscn
+res://scenes/wall.tscn
+res://scripts/floor.gd
+res://scripts/player_paddle.gd
+res://scenes/player_paddle.tscn
+res://scenes/wall.gd
+res://scenes/evil_paddle.tscn
+res://scripts/evil_paddle.gd
+res://scenes/powerup.tscn

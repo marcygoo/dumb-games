@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://v2jb2sme2wln"]
+
+[ext_resource type="PackedScene" uid="uid://d4hgh2ykx0maq" path="res://scenes/player_paddle.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://lv0v3yp56q56" path="res://scenes/ball.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dxc1c0qj30vva" path="res://scenes/floor.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cndi0ryw7saq0" path="res://scenes/wall.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b21x8ja015i2" path="res://scenes/evil_paddle.tscn" id="5_lquwl"]
+
+[node name="main" type="Node2D" unique_id=192605424]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1691890965]
+
+[node name="player_paddle" parent="." unique_id=1906975850 instance=ExtResource("1_ig7tw")]
+position = Vector2(-508, 1)
+
+[node name="evil_paddle" parent="." unique_id=1505442157 node_paths=PackedStringArray("ball") instance=ExtResource("5_lquwl")]
+position = Vector2(508, 0)
+ball = NodePath("../ball")
+
+[node name="ball" parent="." unique_id=1777174166 instance=ExtResource("2_0xm2m")]
+
+[node name="wallsnfloors" type="Node" parent="." unique_id=1181860756]
+
+[node name="wall" parent="wallsnfloors" unique_id=864394023 instance=ExtResource("3_h2yge")]
+position = Vector2(-586, 0)
+
+[node name="wall2" parent="wallsnfloors" unique_id=192425144 instance=ExtResource("3_h2yge")]
+position = Vector2(586, 0)
+
+[node name="floor" parent="wallsnfloors" unique_id=879484154 instance=ExtResource("2_h2yge")]
+position = Vector2(0, 334)
+
+[node name="floor2" parent="wallsnfloors" unique_id=820261693 instance=ExtResource("2_h2yge")]
+position = Vector2(0, -334)
+
+[node name="bg2" type="ColorRect" parent="." unique_id=4359527]
+z_index = -1
+offset_left = -576.00006
+offset_top = -328.0
+offset_right = -536.00006
+offset_bottom = -288.0
+scale = Vector2(28.800219, 16.299746)
+color = Color(0, 0, 0, 1)
