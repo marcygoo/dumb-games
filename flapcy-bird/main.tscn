@@ -1,29 +1,23 @@
 [gd_scene format=3 uid="uid://bkhjufm85r2f"]
 
 [ext_resource type="PackedScene" uid="uid://ddj0vvklyu0cp" path="res://scenes/player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://dc1ssnenqvfix" path="res://main.gd" id="1_lquwl"]
 [ext_resource type="PackedScene" uid="uid://bwaowd1b3btoa" path="res://scenes/killzone.tscn" id="2_0xm2m"]
 [ext_resource type="Script" uid="uid://5f8veikoujgs" path="res://scripts/game_manager.gd" id="3_h2yge"]
-[ext_resource type="PackedScene" uid="uid://bvregkq3hiro8" path="res://scenes/pipe_placer.tscn" id="4_1bvp3"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ihqer"]
-distance = -303.0
+distance = -24.0
 
 [node name="main" type="Node2D" unique_id=1808882549]
+script = ExtResource("1_lquwl")
 
 [node name="GameManager" type="Node" parent="." unique_id=763417406]
 script = ExtResource("3_h2yge")
 
 [node name="player" parent="." unique_id=1871857296 instance=ExtResource("1_ig7tw")]
-position = Vector2(194, 316)
 
 [node name="killzone" parent="." unique_id=1384347643 instance=ExtResource("2_0xm2m")]
-position = Vector2(566, 299)
+position = Vector2(0, 299)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=2001517404]
 shape = SubResource("WorldBoundaryShape2D_ihqer")
-
-[node name="PipePlacer" parent="." unique_id=2077752322 instance=ExtResource("4_1bvp3")]
-position = Vector2(566, 299)
-
-[node name="PipePlacer2" parent="." unique_id=742818559 instance=ExtResource("4_1bvp3")]
-position = Vector2(873, 299)
