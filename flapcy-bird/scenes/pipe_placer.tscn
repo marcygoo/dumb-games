@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bvregkq3hiro8"]
+
+[ext_resource type="Script" uid="uid://ua7k6wwja5ay" path="res://scripts/pipe_placer.gd" id="1_g6fo3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ihqer"]
+size = Vector2(207, 606)
+
+[node name="PipePlacer" type="Area2D" unique_id=2077752322]
+script = ExtResource("1_g6fo3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1330887847]
+position = Vector2(108.5, 12)
+shape = SubResource("RectangleShape2D_ihqer")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

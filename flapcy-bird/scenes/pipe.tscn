@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bedavfwrp4xk8"]
+
+[ext_resource type="PackedScene" uid="uid://bwaowd1b3btoa" path="res://scenes/killzone.tscn" id="1_8x3ej"]
+[ext_resource type="Texture2D" uid="uid://bgkkn4l4xhib2" path="res://icon.svg" id="1_arpqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ihqer"]
+size = Vector2(128, 128)
+
+[node name="pipe" type="Node2D" unique_id=1760732385]
+
+[node name="topbottom" type="Sprite2D" parent="." unique_id=937170936]
+texture = ExtResource("1_arpqm")
+
+[node name="body" type="Sprite2D" parent="." unique_id=2081001893]
+
+[node name="killzone" parent="." unique_id=1384347643 instance=ExtResource("1_8x3ej")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=2060202751]
+shape = SubResource("RectangleShape2D_ihqer")
