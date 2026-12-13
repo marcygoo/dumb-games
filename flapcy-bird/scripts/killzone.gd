@@ -6,6 +6,7 @@ func _on_body_entered(body: Node2D) -> void:
 	print("DEATH!!!!")
 	Engine.time_scale = .5
 	body.get_node("CollisionShape2D").queue_free()
+	body.dead()
 	timer.start()
 
 func _on_timer_timeout() -> void:

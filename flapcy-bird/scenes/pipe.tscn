@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bubciqguo4p1a" path="res://assets/pipe.png" id="1_arpqm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ihqer"]
-size = Vector2(16, 16)
+size = Vector2(14, 16)
 
 [node name="pipe" type="Node2D" unique_id=1760732385]
 script = ExtResource("1_8p0di")

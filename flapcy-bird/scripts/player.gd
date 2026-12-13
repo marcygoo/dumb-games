@@ -26,3 +26,7 @@ func _physics_process(delta: float) -> void:
 		timer.start()
 
 	move_and_slide()
+	
+func dead() -> void:
+	velocity.x = 0
+	velocity.y = 0
