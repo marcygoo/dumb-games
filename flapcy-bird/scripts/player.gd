@@ -3,7 +3,7 @@ extends CharacterBody2D
 @onready var timer: Timer = $Timer
 @onready var birb: Sprite2D = $Sprite2D
 
-@onready var UI_START: Label = $"../UI/StartLabel"
+@onready var UI_START: Label = $"../CanvasLayer/UI/StartLabel"
 
 const SPEED = 400.0
 const JUMP_VELOCITY = -400.0
