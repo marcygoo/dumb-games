@@ -1,12 +1,21 @@
 [gd_scene format=3 uid="uid://d1wm1ivc3g4g1"]
 
+[ext_resource type="Script" uid="uid://cboaorp2pyhrq" path="res://scenes/ground.gd" id="1_lmksl"]
+[ext_resource type="Texture2D" uid="uid://bdfils8im4hk" path="res://assets/grass.png" id="1_mi8v4"]
 [ext_resource type="PackedScene" uid="uid://bwaowd1b3btoa" path="res://scenes/killzone.tscn" id="1_pybca"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ihqer"]
+distance = 3.0
 
 [node name="ground" type="Node2D" unique_id=1409746934]
+z_index = 10
+script = ExtResource("1_lmksl")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1064896027]
+texture_repeat = 2
+texture = ExtResource("1_mi8v4")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 8)
 
 [node name="killzone" parent="." unique_id=1384347643 instance=ExtResource("1_pybca")]
 
