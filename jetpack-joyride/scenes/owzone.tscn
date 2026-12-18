@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cyfix47nmkpbi"]
+
+[ext_resource type="Script" uid="uid://ei6j3wnlp3ku" path="res://scripts/owzone.gd" id="1_o3dbe"]
+
+[node name="owzone" type="Area2D" unique_id=1660309047]
+script = ExtResource("1_o3dbe")
+
+[node name="Timer" type="Timer" parent="." unique_id=2077716721]

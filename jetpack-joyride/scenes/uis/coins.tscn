@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://clqsho8pdgklm"]
+
+[ext_resource type="FontFile" uid="uid://crhsrx2xjawd3" path="res://scenes/HackNerdFontMono-Regular.ttf" id="1_0wmmx"]
+
+[node name="coins" type="Control" unique_id=1486751448]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1816659870]
+
+[node name="Label" type="Label" parent="." unique_id=1390668332]
+layout_mode = 0
+offset_right = 10.0
+offset_bottom = 19.0
+theme_override_fonts/font = ExtResource("1_0wmmx")
+text = "0"

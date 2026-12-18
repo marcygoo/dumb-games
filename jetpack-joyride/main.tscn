@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://e7vy0g58dx4"]
+
+[ext_resource type="PackedScene" uid="uid://clqsho8pdgklm" path="res://scenes/uis/coins.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://ck2vcettxwnep" path="res://scenes/player.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b5u73krd061en" path="res://scenes/ground.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://tjaxyrqdxq4i" path="res://scenes/roof.tscn" id="4_1bvp3"]
+
+[sub_resource type="GDScript" id="GDScript_0xm2m"]
+
+[node name="main" type="Node2D" unique_id=663730579]
+script = SubResource("GDScript_0xm2m")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1772299836]
+visible = false
+
+[node name="Control" type="Control" parent="UI" unique_id=1387550467]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Control" unique_id=392910555]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="coins" parent="UI/Control/VBoxContainer" unique_id=1486751448 instance=ExtResource("1_0xm2m")]
+layout_mode = 2
+
+[node name="player" parent="." unique_id=332099963 instance=ExtResource("2_h2yge")]
+unique_name_in_owner = true
+z_index = 15
+
+[node name="ground" parent="." unique_id=2061967110 instance=ExtResource("3_h2yge")]
+position = Vector2(0, 270)
+
+[node name="roof" parent="." unique_id=1195324232 instance=ExtResource("4_1bvp3")]
+position = Vector2(0, -270)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=155190923]

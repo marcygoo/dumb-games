@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b5u73krd061en"]
+
+[ext_resource type="Script" uid="uid://y3jsi755sjlt" path="res://scripts/ground.gd" id="1_pybca"]
+[ext_resource type="Texture2D" uid="uid://dlqp7rooqvk12" path="res://assets/ground.png" id="2_mi8v4"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1bvp3"]
+distance = 50.5
+
+[node name="ground" type="StaticBody2D" unique_id=2061967110]
+scale = Vector2(3, 3)
+script = ExtResource("1_pybca")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=26730306]
+texture_repeat = 2
+texture = ExtResource("2_mi8v4")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 36)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2037779782]
+position = Vector2(0, 50)
+shape = SubResource("WorldBoundaryShape2D_1bvp3")
