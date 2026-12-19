@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bea12h8he5ggh"]
+
+[ext_resource type="Texture2D" uid="uid://bfhibrb2srfo1" path="res://assets/placeholder.png" id="1_oua8y"]
+[ext_resource type="PackedScene" uid="uid://cyfix47nmkpbi" path="res://scenes/owzone.tscn" id="2_5g6bt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cauck"]
+size = Vector2(16, 16)
+
+[node name="laser_placer" type="StaticBody2D" unique_id=184019409]
+scale = Vector2(3, 3)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1504640861]
+texture = ExtResource("1_oua8y")
+
+[node name="owzone" parent="." unique_id=1660309047 instance=ExtResource("2_5g6bt")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="owzone" unique_id=1022369743]
+shape = SubResource("RectangleShape2D_cauck")

@@ -1,14 +1,20 @@
 [gd_scene format=3 uid="uid://e7vy0g58dx4"]
 
 [ext_resource type="PackedScene" uid="uid://clqsho8pdgklm" path="res://scenes/uis/coins.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://brsk3pca1kaab" path="res://gm.gd" id="1_7mycd"]
 [ext_resource type="PackedScene" uid="uid://ck2vcettxwnep" path="res://scenes/player.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://b5u73krd061en" path="res://scenes/ground.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://tjaxyrqdxq4i" path="res://scenes/roof.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dyy2r67soysq6" path="res://scenes/placers/coin.tscn" id="5_lquwl"]
 
 [sub_resource type="GDScript" id="GDScript_0xm2m"]
 
 [node name="main" type="Node2D" unique_id=663730579]
 script = SubResource("GDScript_0xm2m")
+
+[node name="GM" type="Node" parent="." unique_id=1881118325]
+unique_name_in_owner = true
+script = ExtResource("1_7mycd")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1772299836]
 visible = false
@@ -38,3 +44,6 @@ position = Vector2(0, 270)
 position = Vector2(0, -270)
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=155190923]
+
+[node name="coin" parent="." unique_id=1283552314 instance=ExtResource("5_lquwl")]
+position = Vector2(340.00003, 245)
