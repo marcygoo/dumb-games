@@ -18,14 +18,8 @@ func setup(DATA_NEW: SkyStoneData) -> void:
 	set_spikes(DATA.SPIKES_EAST, "East")
 	set_spikes(DATA.SPIKES_SOUTH, "South")
 	set_spikes(DATA.SPIKES_WEST, "West")
-	print(DATA.SPIKES_NORTH)
-	print(DATA.SPIKES_EAST)
-	print(DATA.SPIKES_SOUTH)
-	print(DATA.SPIKES_WEST)
-
-
-	print("hi")
 	#if DATA: pass
+	
 
 func set_spikes(spikes: int, direction: String) -> void:
 	var spike: Sprite2D
@@ -46,6 +40,6 @@ func set_spikes(spikes: int, direction: String) -> void:
 	
 	spike.region_rect.position.y = 2 * (spikes - 1)
 
-func _on_gui_input(event: InputEvent) -> void:
+func _gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		stone_clicked.emit(self) 
+		stone_clicked.emit(self)

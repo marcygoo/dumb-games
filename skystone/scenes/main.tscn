@@ -7,4 +7,6 @@
 scale = Vector2(6, 6)
 script = ExtResource("1_o5qli")
 
-[node name="deck_builder" parent="." unique_id=1675172821 instance=ExtResource("2_0wfyh")]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1560475774]
+
+[node name="deck_builder" parent="CanvasLayer" unique_id=1675172821 instance=ExtResource("2_0wfyh")]
