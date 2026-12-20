@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SkyStoneData" format=3 uid="uid://bn8s6ljt762la"]
+
+[ext_resource type="Script" uid="uid://s7oe3da55kwl" path="res://scripts/skystonedata.gd" id="1_hrpcm"]
+
+[resource]
+script = ExtResource("1_hrpcm")
+SKYSTONE_NAME = "Drow Lance Master"
+SPIKES_NORTH = 1
+SPIKES_WEST = 1
+metadata/_custom_type_script = "uid://s7oe3da55kwl"

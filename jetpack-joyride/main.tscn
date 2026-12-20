@@ -36,12 +36,13 @@ layout_mode = 2
 [node name="player" parent="." unique_id=332099963 instance=ExtResource("2_h2yge")]
 unique_name_in_owner = true
 z_index = 15
+position = Vector2(-492, 234)
 
 [node name="ground" parent="." unique_id=2061967110 instance=ExtResource("3_h2yge")]
-position = Vector2(0, 270)
+position = Vector2(504.00003, 270)
 
 [node name="roof" parent="." unique_id=1195324232 instance=ExtResource("4_1bvp3")]
-position = Vector2(0, -270)
+position = Vector2(-552, -270)
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=155190923]
 

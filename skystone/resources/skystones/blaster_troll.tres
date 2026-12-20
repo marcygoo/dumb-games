@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="SkyStoneData" format=3 uid="uid://blnyx1g21ihy0"]
+
+[ext_resource type="Script" uid="uid://s7oe3da55kwl" path="res://scripts/skystonedata.gd" id="1_31ycy"]
+
+[resource]
+script = ExtResource("1_31ycy")
+SKYSTONE_NAME = "Blaster Troll"
+metadata/_custom_type_script = "uid://s7oe3da55kwl"

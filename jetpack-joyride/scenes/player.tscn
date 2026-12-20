@@ -17,5 +17,6 @@ texture = ExtResource("2_g2els")
 shape = SubResource("CircleShape2D_r4x6q")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1325620242]
+limit_left = -600
 limit_top = 0
 limit_bottom = 0

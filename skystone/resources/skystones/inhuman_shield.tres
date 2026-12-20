@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SkyStoneData" format=3 uid="uid://v076etk78ini"]
+
+[ext_resource type="Script" uid="uid://s7oe3da55kwl" path="res://scripts/skystonedata.gd" id="1_3f6ev"]
+
+[resource]
+script = ExtResource("1_3f6ev")
+SKYSTONE_NAME = "Inhuman Shield"
+SPIKES_SOUTH = 2
+SPIKES_EAST = 1
+SPIKES_WEST = 1
+metadata/_custom_type_script = "uid://s7oe3da55kwl"
