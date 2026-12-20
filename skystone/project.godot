@@ -11,6 +11,8 @@ config_version=5
 [application]
 
 config/name="skystone"
+config/tags=PackedStringArray("learnin")
+run/main_scene="uid://c0p3k65xpjrop"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -18,6 +20,10 @@ config/icon="res://icon.svg"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="skystone"
 
 [file_customization]
 

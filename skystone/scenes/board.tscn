@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://c06os32m15q8p"]
 
+[ext_resource type="Script" uid="uid://b8v835d2baydd" path="res://scripts/board.gd" id="1_bw3vb"]
+
 [node name="board" type="Node2D" unique_id=1793570086]
+script = ExtResource("1_bw3vb")
 
 [node name="gm" type="Node" parent="." unique_id=309720665]
 unique_name_in_owner = true
