@@ -1,21 +1,37 @@
 [gd_scene format=3 uid="uid://ds5m47fyukx8l"]
 
 [ext_resource type="Script" uid="uid://b3xjx86c4fpfc" path="res://scripts/deck_builder.gd" id="1_1m1it"]
+[ext_resource type="Script" uid="uid://s7oe3da55kwl" path="res://scripts/skystonedata.gd" id="2_nx1ff"]
+[ext_resource type="Script" uid="uid://b8ihevb0uxiby" path="res://scripts/deck.gd" id="3_im7dm"]
+[ext_resource type="Script" uid="uid://yrx62k6mde6m" path="res://scripts/collection.gd" id="4_herib"]
+
+[sub_resource type="Resource" id="Resource_sugp2"]
+script = ExtResource("3_im7dm")
+metadata/_custom_type_script = "uid://b8ihevb0uxiby"
+
+[sub_resource type="Resource" id="Resource_0wfyh"]
+script = ExtResource("4_herib")
+metadata/_custom_type_script = "uid://yrx62k6mde6m"
 
 [node name="deck_builder" type="Control" unique_id=1675172821]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_1m1it")
+DECK = SubResource("Resource_sugp2")
+COLLECTION = SubResource("Resource_0wfyh")
 
 [node name="deck_container" type="HBoxContainer" parent="." unique_id=1981616240]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=902251797]
+[node name="collection" type="ScrollContainer" parent="." unique_id=902251797]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1150.0
+offset_bottom = 237.0
 
-[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=1847697893]
+[node name="GridContainer" type="GridContainer" parent="collection" unique_id=1847697893]
 layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 5
