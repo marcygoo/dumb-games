@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://clqsho8pdgklm"]
 
-[ext_resource type="FontFile" uid="uid://crhsrx2xjawd3" path="res://scenes/HackNerdFontMono-Regular.ttf" id="1_0wmmx"]
+[ext_resource type="Texture2D" uid="uid://cgbkng5e7faxp" path="res://assets/coin.png" id="1_huolc"]
 
 [node name="coins" type="Control" unique_id=1486751448]
 layout_mode = 3
@@ -11,10 +11,16 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1816659870]
+position = Vector2(9.5, 9.5)
+scale = Vector2(1.1875, 1.1875)
+texture = ExtResource("1_huolc")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
 
 [node name="Label" type="Label" parent="." unique_id=1390668332]
 layout_mode = 0
-offset_right = 10.0
-offset_bottom = 19.0
-theme_override_fonts/font = ExtResource("1_0wmmx")
+offset_left = 19.0
+offset_top = -3.0
+offset_right = 29.0
+offset_bottom = 20.0
 text = "0"
