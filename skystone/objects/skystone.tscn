@@ -2,7 +2,9 @@
 
 [ext_resource type="Script" uid="uid://1yqri2tieev8" path="res://scripts/skystone.gd" id="1_hw141"]
 
-[node name="skystone" type="Node2D" unique_id=1796249783]
+[node name="skystone" type="Control" unique_id=942565333]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_hw141")
 
 [node name="sprite" type="Sprite2D" parent="." unique_id=1224952015]
@@ -10,3 +12,6 @@ script = ExtResource("1_hw141")
 [node name="border" type="Sprite2D" parent="." unique_id=337143615]
 
 [node name="spikes" type="Sprite2D" parent="." unique_id=43128437]
+
+[connection signal="STONE_CLICKED" from="." to="." method="_on_stone_clicked"]
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
