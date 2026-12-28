@@ -58,7 +58,10 @@ func _on_skystone_special_played(stone: Skystone, special: SkystoneDAT.Special, 
 		SkystoneDAT.Special.FIREBALL:
 			# deal damage to every equal to multiplier to every opposing stone.
 			# go through other side array?
-			pass
+			var x: int = 1 if IS_YOUR_TURN else 0
+			for y in BOARD_HEIGHT:
+				BOARD[x][y] -= mult
+
 		SkystoneDAT.Special.HEARTBOOST:
 			# restore health equal to multipler.
 			# CAN overheal (yay bonus health)
@@ -69,13 +72,10 @@ func _on_skystone_special_played(stone: Skystone, special: SkystoneDAT.Special, 
 				
 		SkystoneDAT.Special.SHEEPIFY:
 			# transforms stone directing opposing into sheep (1 health, 1 attack)
-			# IF no opposing target strongest
-			
-			#POS MIGHT NOT WORK???? IDK WHAT VECTOR2I IT GIVES
-			if IS_YOUR_TURN:	
-				BOARD[1][pos.y] = preload("res://resources/skystones/sheep.tres")
-			else:
-				BOARD[0][pos.y] = preload("res://resources/skystones/sheep.tres")
+			# IF no opposing target strongest	
+			var x: int = 1 if IS_YOUR_TURN else 0
+			BOARD[x][pos.y] = preload("res://resources/skystones/sheep.tres")
+
 		SkystoneDAT.Special.LIGHTNINGBOLT:
 			if IS_YOUR_TURN:
 				OPP_HEALTH -= mult
