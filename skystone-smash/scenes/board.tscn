@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d2lgyuokfrkjr"]
+
+[ext_resource type="Script" uid="uid://bi5ruqxnpujvm" path="res://scripts/board.gd" id="1_tx6nw"]
+[ext_resource type="PackedScene" uid="uid://dbfr36swuv84o" path="res://objects/skystone.tscn" id="2_nglv8"]
+
+[node name="board" type="Node2D" unique_id=674198092]
+script = ExtResource("1_tx6nw")
+
+[node name="skystone" parent="." unique_id=669184203 instance=ExtResource("2_nglv8")]
+
+[connection signal="special_played" from="skystone" to="." method="_on_skystone_special_played"]

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkystoneDAT" format=3 uid="uid://574srustgnal"]
+
+[ext_resource type="Script" uid="uid://meq0lu7eg015" path="res://scripts/skystonedat.gd" id="1_7ja6d"]
+
+[resource]
+script = ExtResource("1_7ja6d")
+HEALTH = 1
+DAMAGE = 1
+metadata/_custom_type_script = "uid://meq0lu7eg015"

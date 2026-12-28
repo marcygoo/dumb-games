@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dbfr36swuv84o"]
+
+[ext_resource type="Script" uid="uid://b42afday8ob27" path="res://scripts/skystone.gd" id="1_hw141"]
+
+[node name="skystone" type="Sprite2D" unique_id=669184203]
+script = ExtResource("1_hw141")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=981715763]

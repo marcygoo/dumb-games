@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkystoneDAT" format=3 uid="uid://cn4e4ns3ks4cn"]
+
+[ext_resource type="Script" uid="uid://meq0lu7eg015" path="res://scripts/skystonedat.gd" id="1_mr38l"]
+
+[resource]
+script = ExtResource("1_mr38l")
+SKYSTONE_NAME = "Bad Juju"
+HEALTH = 2
+metadata/_custom_type_script = "uid://meq0lu7eg015"
