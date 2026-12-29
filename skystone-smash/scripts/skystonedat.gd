@@ -19,3 +19,4 @@ enum Special {
 @export_group("Special")
 @export var SPECIAL: Special = Special.NONE
 @export_range(1, 4) var SPECIAL_MULT: int = 1
+@export var SPECIAL_TEXTURE: Texture2D
